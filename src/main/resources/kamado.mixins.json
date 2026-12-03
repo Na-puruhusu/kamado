@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.napuruhusu.kamado.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "kamado.refmap.json",
+  "mixins": [
+    "AbstractFurnaceBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
