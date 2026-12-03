@@ -1,0 +1,10 @@
+version:3465
+onboardAccessibility:false
+pauseOnLostFocus:false
+guiScale:3
+lang:ja_jp
+narrator:0
+renderDistance:4
+simulationDistance:5
+tutorialStep:none
+soundCategory_master:0.0

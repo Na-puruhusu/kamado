@@ -31,7 +31,15 @@ minecraft {
             }
         }
 
-        client {}
+        client {
+            property 'kamado.smoketest', 'true'
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--width', '1280', '--height', '720'
+        }
+
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
 
         server {
             args '--nogui'
